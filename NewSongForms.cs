@@ -20,6 +20,11 @@ namespace MusicPlaylist_HND
 
         private void btnAddNewSong_Click(object sender, EventArgs e)
         {
+            if (!playlist.CanHold(playlist.Songs.Count + 1))
+            {
+                MessageBox.Show("This free playlist is full (limit " + playlist.Capacity + " songs)");
+                return;
+            }
             //get song details from text boxes
             string author = txtBoxSongAuthor.Text;
             string name = txtBoxSongName.Text;

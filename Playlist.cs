@@ -21,5 +21,19 @@ namespace MusicPlaylist_HND
             //emptry hashset to hold songs in playlist
             Songs = new HashSet<string>();
         }
+
+        //free playlists can only have 100 songs
+        public int Capacity = 100;
+
+        //true when the playlist has room for this many songs
+        public bool CanHold(int songCount)
+        {
+            //premium playlists have no limit
+            if (isPremium)
+            {
+                return true;
+            }
+            return songCount <= Capacity;
+        }
     }
 }

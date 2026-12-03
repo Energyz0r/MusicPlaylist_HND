@@ -79,6 +79,7 @@
             this.btnDelete.TabIndex = 2;
             this.btnDelete.Text = "Delete";
             this.btnDelete.UseVisualStyleBackColor = true;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             // 
             // btnNewPlaylist
             // 
@@ -121,6 +122,7 @@
             this.btnRemoveSong.TabIndex = 4;
             this.btnRemoveSong.Text = "Remove Song";
             this.btnRemoveSong.UseVisualStyleBackColor = true;
+            this.btnRemoveSong.Click += new System.EventHandler(this.btnRemoveSong_Click);
             // 
             // btnAddSong
             // 

@@ -40,12 +40,9 @@
             this.btnUnion = new System.Windows.Forms.RadioButton();
             this.btnShowResult = new System.Windows.Forms.Button();
             this.grpBoxCompare = new System.Windows.Forms.GroupBox();
-            this.chkBoxEquals = new System.Windows.Forms.CheckBox();
-            this.chkBoxOverlaps = new System.Windows.Forms.CheckBox();
-            this.chkBoxSubset = new System.Windows.Forms.CheckBox();
             this.grpBoxResult = new System.Windows.Forms.GroupBox();
             this.btnSavePlaylist = new System.Windows.Forms.Button();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtBoxNewName = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.lblTotalLength = new System.Windows.Forms.Label();
             this.lblSongs = new System.Windows.Forms.Label();
@@ -54,6 +51,11 @@
             this.colName = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.Duration = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.btnClose = new System.Windows.Forms.Button();
+            this.btnSavePremiumPlaylist = new System.Windows.Forms.Button();
+            this.rdoSortAuthor = new System.Windows.Forms.RadioButton();
+            this.rdoSortName = new System.Windows.Forms.RadioButton();
+            this.rdoSortDuration = new System.Windows.Forms.RadioButton();
+            this.rdoSortDescending = new System.Windows.Forms.RadioButton();
             this.grpBoxChoosePl.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.grpBoxCompare.SuspendLayout();
@@ -173,53 +175,22 @@
             // 
             // grpBoxCompare
             // 
-            this.grpBoxCompare.Controls.Add(this.chkBoxEquals);
-            this.grpBoxCompare.Controls.Add(this.chkBoxOverlaps);
-            this.grpBoxCompare.Controls.Add(this.chkBoxSubset);
+            this.grpBoxCompare.Controls.Add(this.rdoSortDescending);
+            this.grpBoxCompare.Controls.Add(this.rdoSortDuration);
+            this.grpBoxCompare.Controls.Add(this.rdoSortName);
+            this.grpBoxCompare.Controls.Add(this.rdoSortAuthor);
             this.grpBoxCompare.Location = new System.Drawing.Point(13, 250);
             this.grpBoxCompare.Name = "grpBoxCompare";
             this.grpBoxCompare.Size = new System.Drawing.Size(228, 140);
             this.grpBoxCompare.TabIndex = 3;
             this.grpBoxCompare.TabStop = false;
-            this.grpBoxCompare.Text = "Compare";
-            // 
-            // chkBoxEquals
-            // 
-            this.chkBoxEquals.AutoCheck = false;
-            this.chkBoxEquals.AutoSize = true;
-            this.chkBoxEquals.Location = new System.Drawing.Point(7, 101);
-            this.chkBoxEquals.Name = "chkBoxEquals";
-            this.chkBoxEquals.Size = new System.Drawing.Size(77, 17);
-            this.chkBoxEquals.TabIndex = 2;
-            this.chkBoxEquals.Text = "A equals B";
-            this.chkBoxEquals.UseVisualStyleBackColor = true;
-            // 
-            // chkBoxOverlaps
-            // 
-            this.chkBoxOverlaps.AutoCheck = false;
-            this.chkBoxOverlaps.AutoSize = true;
-            this.chkBoxOverlaps.Location = new System.Drawing.Point(7, 66);
-            this.chkBoxOverlaps.Name = "chkBoxOverlaps";
-            this.chkBoxOverlaps.Size = new System.Drawing.Size(86, 17);
-            this.chkBoxOverlaps.TabIndex = 1;
-            this.chkBoxOverlaps.Text = "A overlaps B";
-            this.chkBoxOverlaps.UseVisualStyleBackColor = true;
-            // 
-            // chkBoxSubset
-            // 
-            this.chkBoxSubset.AutoCheck = false;
-            this.chkBoxSubset.AutoSize = true;
-            this.chkBoxSubset.Location = new System.Drawing.Point(6, 33);
-            this.chkBoxSubset.Name = "chkBoxSubset";
-            this.chkBoxSubset.Size = new System.Drawing.Size(99, 17);
-            this.chkBoxSubset.TabIndex = 0;
-            this.chkBoxSubset.Text = "A is subset of B";
-            this.chkBoxSubset.UseVisualStyleBackColor = true;
+            this.grpBoxCompare.Text = "Sort By";
             // 
             // grpBoxResult
             // 
+            this.grpBoxResult.Controls.Add(this.btnSavePremiumPlaylist);
             this.grpBoxResult.Controls.Add(this.btnSavePlaylist);
-            this.grpBoxResult.Controls.Add(this.textBox1);
+            this.grpBoxResult.Controls.Add(this.txtBoxNewName);
             this.grpBoxResult.Controls.Add(this.label1);
             this.grpBoxResult.Controls.Add(this.lblTotalLength);
             this.grpBoxResult.Controls.Add(this.lblSongs);
@@ -233,24 +204,25 @@
             // 
             // btnSavePlaylist
             // 
-            this.btnSavePlaylist.Location = new System.Drawing.Point(13, 317);
+            this.btnSavePlaylist.Location = new System.Drawing.Point(6, 326);
             this.btnSavePlaylist.Name = "btnSavePlaylist";
-            this.btnSavePlaylist.Size = new System.Drawing.Size(281, 23);
+            this.btnSavePlaylist.Size = new System.Drawing.Size(128, 23);
             this.btnSavePlaylist.TabIndex = 5;
             this.btnSavePlaylist.Text = "Save as Playlist";
             this.btnSavePlaylist.UseVisualStyleBackColor = true;
+            this.btnSavePlaylist.Click += new System.EventHandler(this.btnSavePlaylist_Click);
             // 
-            // textBox1
+            // txtBoxNewName
             // 
-            this.textBox1.Location = new System.Drawing.Point(10, 278);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(284, 20);
-            this.textBox1.TabIndex = 4;
+            this.txtBoxNewName.Location = new System.Drawing.Point(7, 280);
+            this.txtBoxNewName.Name = "txtBoxNewName";
+            this.txtBoxNewName.Size = new System.Drawing.Size(287, 20);
+            this.txtBoxNewName.TabIndex = 4;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(10, 261);
+            this.label1.Location = new System.Drawing.Point(7, 264);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(131, 13);
             this.label1.TabIndex = 3;
@@ -259,7 +231,7 @@
             // lblTotalLength
             // 
             this.lblTotalLength.AutoSize = true;
-            this.lblTotalLength.Location = new System.Drawing.Point(124, 227);
+            this.lblTotalLength.Location = new System.Drawing.Point(124, 230);
             this.lblTotalLength.Name = "lblTotalLength";
             this.lblTotalLength.Size = new System.Drawing.Size(67, 13);
             this.lblTotalLength.TabIndex = 2;
@@ -268,7 +240,7 @@
             // lblSongs
             // 
             this.lblSongs.AutoSize = true;
-            this.lblSongs.Location = new System.Drawing.Point(7, 228);
+            this.lblSongs.Location = new System.Drawing.Point(7, 231);
             this.lblSongs.Name = "lblSongs";
             this.lblSongs.Size = new System.Drawing.Size(37, 13);
             this.lblSongs.TabIndex = 1;
@@ -281,7 +253,7 @@
             this.colName,
             this.Duration});
             this.lstBoxResult.HideSelection = false;
-            this.lstBoxResult.Location = new System.Drawing.Point(7, 20);
+            this.lstBoxResult.Location = new System.Drawing.Point(7, 23);
             this.lstBoxResult.Name = "lstBoxResult";
             this.lstBoxResult.Size = new System.Drawing.Size(287, 201);
             this.lstBoxResult.TabIndex = 0;
@@ -311,6 +283,60 @@
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = true;
             // 
+            // btnSavePremiumPlaylist
+            // 
+            this.btnSavePremiumPlaylist.Location = new System.Drawing.Point(163, 326);
+            this.btnSavePremiumPlaylist.Name = "btnSavePremiumPlaylist";
+            this.btnSavePremiumPlaylist.Size = new System.Drawing.Size(131, 23);
+            this.btnSavePremiumPlaylist.TabIndex = 6;
+            this.btnSavePremiumPlaylist.Text = "Save Premium Playlist";
+            this.btnSavePremiumPlaylist.UseVisualStyleBackColor = true;
+            this.btnSavePremiumPlaylist.Click += new System.EventHandler(this.btnSavePremiumPlaylist_Click);
+            // 
+            // rdoSortAuthor
+            // 
+            this.rdoSortAuthor.AutoSize = true;
+            this.rdoSortAuthor.Location = new System.Drawing.Point(7, 32);
+            this.rdoSortAuthor.Name = "rdoSortAuthor";
+            this.rdoSortAuthor.Size = new System.Drawing.Size(56, 17);
+            this.rdoSortAuthor.TabIndex = 0;
+            this.rdoSortAuthor.TabStop = true;
+            this.rdoSortAuthor.Text = "Author";
+            this.rdoSortAuthor.UseVisualStyleBackColor = true;
+            // 
+            // rdoSortName
+            // 
+            this.rdoSortName.AutoSize = true;
+            this.rdoSortName.Location = new System.Drawing.Point(7, 55);
+            this.rdoSortName.Name = "rdoSortName";
+            this.rdoSortName.Size = new System.Drawing.Size(81, 17);
+            this.rdoSortName.TabIndex = 1;
+            this.rdoSortName.TabStop = true;
+            this.rdoSortName.Text = "Song Name";
+            this.rdoSortName.UseVisualStyleBackColor = true;
+            // 
+            // rdoSortDuration
+            // 
+            this.rdoSortDuration.AutoSize = true;
+            this.rdoSortDuration.Location = new System.Drawing.Point(7, 78);
+            this.rdoSortDuration.Name = "rdoSortDuration";
+            this.rdoSortDuration.Size = new System.Drawing.Size(65, 17);
+            this.rdoSortDuration.TabIndex = 2;
+            this.rdoSortDuration.TabStop = true;
+            this.rdoSortDuration.Text = "Duration";
+            this.rdoSortDuration.UseVisualStyleBackColor = true;
+            // 
+            // rdoSortDescending
+            // 
+            this.rdoSortDescending.AutoSize = true;
+            this.rdoSortDescending.Location = new System.Drawing.Point(6, 104);
+            this.rdoSortDescending.Name = "rdoSortDescending";
+            this.rdoSortDescending.Size = new System.Drawing.Size(82, 17);
+            this.rdoSortDescending.TabIndex = 3;
+            this.rdoSortDescending.TabStop = true;
+            this.rdoSortDescending.Text = "Descending";
+            this.rdoSortDescending.UseVisualStyleBackColor = true;
+            // 
             // CombineForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -324,7 +350,7 @@
             this.Controls.Add(this.grpBoxChoosePl);
             this.Name = "CombineForm";
             this.Text = "CombineForm";
-            this.Load += new System.EventHandler(this.CombineForm_Load);
+            this.Load += new System.EventHandler(this.LoadPlaylists);
             this.grpBoxChoosePl.ResumeLayout(false);
             this.grpBoxChoosePl.PerformLayout();
             this.groupBox1.ResumeLayout(false);
@@ -351,19 +377,21 @@
         private System.Windows.Forms.RadioButton btnUnion;
         private System.Windows.Forms.Button btnShowResult;
         private System.Windows.Forms.GroupBox grpBoxCompare;
-        private System.Windows.Forms.CheckBox chkBoxEquals;
-        private System.Windows.Forms.CheckBox chkBoxOverlaps;
-        private System.Windows.Forms.CheckBox chkBoxSubset;
         private System.Windows.Forms.GroupBox grpBoxResult;
         private System.Windows.Forms.ListView lstBoxResult;
         private System.Windows.Forms.ColumnHeader Author;
         private System.Windows.Forms.ColumnHeader colName;
         private System.Windows.Forms.ColumnHeader Duration;
         private System.Windows.Forms.Button btnSavePlaylist;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtBoxNewName;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lblTotalLength;
         private System.Windows.Forms.Label lblSongs;
         private System.Windows.Forms.Button btnClose;
+        private System.Windows.Forms.Button btnSavePremiumPlaylist;
+        private System.Windows.Forms.RadioButton rdoSortDescending;
+        private System.Windows.Forms.RadioButton rdoSortDuration;
+        private System.Windows.Forms.RadioButton rdoSortName;
+        private System.Windows.Forms.RadioButton rdoSortAuthor;
     }
 }
